@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gyminimal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Gyminimal</h1>
+
+  <!-- DARK MODE BUTTON -->
+  <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+
+  <!-- FORM -->
+  <div class="form">
+    <input type="text" id="exercise" placeholder="Exercise">
+    <input type="number" id="reps" placeholder="Reps">
+    <input type="number" id="weight" placeholder="Weight (kg)">
+    <input type="number" id="restTime" placeholder="Rest time (seconds)">
+    <button onclick="addWorkout()">Add Workout</button>
+  </div>
+
+  <!-- WORKOUT LIST -->
+  <div id="workoutList"></div>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
